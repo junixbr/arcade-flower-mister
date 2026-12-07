@@ -1,0 +1,42 @@
+<misterromdescription>
+  <name>Flower (US)</name>
+  <setname>flower</setname>
+  <rbf>Arcade-Flower</rbf>
+  <rom index="0" zip="flower.zip" md5="2f55e968ddc87bd6f4c1c8769cd7aaf6">
+    <part name="1.5j" crc="a4c3af78" />
+    <part name="2.5f" crc="7c7ee2d8" />
+    <part name="3.10d" crc="8866c2b0" />
+    <part name="10.13e" crc="62f9b28c" />
+    <part name="8.10e" crc="f85eb20f" />
+    <part name="6.7e" crc="3e97843f" />
+    <part name="9.12e" crc="f1d9915e" />
+    <part name="15.9e" crc="1cad9f72" />
+    <part name="14.19e" crc="11b491c5" />
+    <part name="13.17e" crc="ea743986" />
+    <part name="12.16e" crc="e3779f7f" />
+    <part name="11.14e" crc="8801b34f" />
+    <part name="4.12a" crc="851ed9fd" />
+    <part name="5.16a" crc="42fa2853" />
+    <part name="82s129.k3" crc="5aab7b41" />
+    <part name="82s129.k2" crc="ababb072" />
+    <part name="82s129.k1" crc="d311ed0d" />
+    <part name="82s147.d7" crc="f0dbb2a7" />
+    <part name="82s147.j18" crc="d7de0860" />
+    <part name="82s123.k7" crc="ea9c65e4" />
+    <part name="82s129.a1" crc="c8dad3fc" />
+  </rom>
+  <switches default="FF,9D">
+    <dip name="Energy loss" bits="3" ids="Slow,Fast" values="1,0" />
+    <dip name="Invulnerability" bits="4" ids="Off,On" values="1,0" />
+    <dip name="Weapons on death" bits="5" ids="Keep,Lose" values="0,1" />
+    <dip name="Difficulty" bits="6" ids="Normal,Hard" values="1,0" />
+    <dip name="Shot range" bits="7" ids="Short,Long" values="1,0" />
+    <dip name="Lives" bits="8,10" ids="1,2,3,4,5,6,7,Infinite" values="7,6,5,4,3,2,1,0" />
+    <dip name="Coinage" bits="11,12" ids="3 coins / 1 credit,2 coins / 1 credit,1 coin / 1 credit,1 coin / 2 credits" values="0,1,3,2" />
+    <dip name="Cabinet" bits="13" ids="Upright,Cocktail" values="0,1" />
+    <dip name="Demo sounds" bits="14" ids="On,Off" values="0,1" />
+    <dip name="Bonus life" bits="15" ids="30k then every 50k,50k then every 80k" values="1,0" />
+  </switches>
+  <buttons names="Laser,Missile,Cutter,Coin,Start 1,Start 2" default="A,B,X,Select,Start,R" count="3" />
+  <year>1986</year>
+</misterromdescription>
