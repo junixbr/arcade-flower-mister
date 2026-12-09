@@ -2,6 +2,14 @@
 
 A Cyclone V arcade hardware core for the MiSTer DE10-Nano platform. The project implements the three Z80 processors, shared memory, tile and sprite video, and eight-voice PCM audio used by the US/Komax board.
 
+## Screenshots
+
+Captured from Flower (US) running on a MiSTer DE10-Nano.
+
+| Title screen | Attract mode | Ranking and items |
+| --- | --- | --- |
+| ![Flower title screen](docs/images/flower-title.png) | ![Flower attract mode](docs/images/flower-attract-mode.png) | ![Flower ranking and item guide](docs/images/flower-ranking.png) |
+
 ## Build and install
 
 1. Open Arcade-Flower.qpf in Quartus Prime Lite 17.0.2 or run the build from the repository root.
